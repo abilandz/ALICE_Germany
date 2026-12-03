@@ -1,9 +1,9 @@
-# ALICE_Germany
-Last update: 20261003-2
+# ALICE  Deutschland
+Last update: 20261203-1
 
 
 
-Author list consisting of ALICE members affiliated with institutes and universities in Germany.
+Author list consisting of ALICE members affiliated with institutes and universities in Germany. Until December 3rd, 2026 the author list was published at the DPG website as "ALICE Germany", after that date it was changed to "ALICE Deutschland".
 
 
 
@@ -29,7 +29,7 @@ Author list consisting of ALICE members affiliated with institutes and universit
 
 **Submission to the DPG website:**
 
-1. Create directly on the DPG website a dummy author list for "ALICE Germany" Collaboration, merely to obtain the modification key for it (received via automatically generated email)
+1. Create directly on the DPG website a dummy author list for "ALICE Deutschland" collaboration, merely to obtain the modification key for it (received via automatically generated email)
 2. In the final version of file "DPG_format.tex" insert the line ```\scKey{...}``` somewhere **within** the ```\begin{scCollaboration}``` and ```\end{scCollaboration}```, and inject the modification key within curly braces
 3. Update on the DPG website the dummy author list with "DPG_format.tex" edited as in Step 2 above &mdash;  go to the Abstract submission, and the relevant section to upload modified LaTeX file this way is entitled _"Alternative 1: Restore an already filled form"_
 4. For any future update of "DPG_format.tex" follow the same procedure, just modification key will need to be updated
@@ -53,3 +53,6 @@ To see the list of all tags in this repository, execute in its top-level directo
 **Other remarks:**
 
 1. The author list of all ALICE members can be generated in LaTeX, pdf and few other formats and exported from this link: https://alice-glance.cern.ch/alice/membership/members/author_list.php
+2. When sorting surnames alphabetically in the German language, the following rules apply for compound surnames:
+   + The prefix is not used as the primary sorting key. Examples: "van Engelen" is sorted under "E", "La Pointe" under "P", "El Mard Bouziani" under "M" etc.
+   + Hyphenated prefixes are treated as part of the surname. Examples: "Al-Turany" is sorted under "A", etc.
