@@ -1,5 +1,5 @@
 # ALICE  Deutschland
-Last update: 20261204-1
+Last update: 20261204-2
 
 
 
@@ -53,7 +53,8 @@ To see the list of all tags in this repository, execute in its top-level directo
 **Other remarks:**
 
 1. The author list of all ALICE members can be generated in LaTeX, pdf and few other formats and exported from this link: https://alice-glance.cern.ch/alice/membership/members/author_list.php
-2. When sorting surnames alphabetically in the German language, the following rules apply for compound surnames:
-   + The prefix is not used as the primary sorting key. Examples: "van Engelen" is sorted under "E", "La Pointe" under "P", "El Mard Bouziani" under "M" etc.
-   + Hyphenated prefixes are treated as part of the surname. Examples: "Al-Turany" is sorted under "A", etc.
+2. When sorting surnames alphabetically in the German language, the following rules apply (based on **DIN 5007 Variant 1** rule):
+   + For compound surnames, the prefix is not used as the primary sorting key (Examples: "van Engelen" is sorted under "E", "La Pointe" under "P", "El Mard Bouziani" under "M" etc.)
+   + Hyphenated prefixes are treated as part of the surname (Example: "Al-Turany" is sorted under "A", etc.)
+   + Umlaut is not expanded when sorting and it is sorted immediately after the corresponding vowel (Example: "Hö..." is always sorted after "Ho...", etc.) 
 3. In the online submission form for author list at the DPG website, "scharfes S" in the personal names cannot be used (neither the standard "\ss" nor "{\ss}" syntax in the LaTeX source code is accepted). Therefore, use only "ss" for "scharfes S" in the personal names (Example: use "Ungewiss" instead of "Ungewi\ss" or "Ungewi{\ss}"). On the other hand, the standard LaTeX syntax for "scharfes S" can be used for affiliations (Example: "Gie{\ss}en" compiled perfectly fine).     
